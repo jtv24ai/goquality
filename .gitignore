@@ -1,0 +1,59 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Testing
+coverage/
+
+# Production
+build/
+dist/
+
+# Misc
+.DS_Store
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+Thumbs.db
+
+# Database
+*.db
+*.sqlite
+
+# Prisma
+backend/prisma/migrations/
+!backend/prisma/migrations/**/migration.sql
+
+# Mobile
+mobile/ios/Pods/
+mobile/android/.gradle/
+mobile/android/app/build/
+mobile/.expo/
+
+# Backend
+backend/.env
+backend/uploads/
+
+# Web
+web/.next/
+web/out/
+

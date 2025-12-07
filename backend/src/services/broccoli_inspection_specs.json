@@ -1,0 +1,193 @@
+{
+  "commodity": "Broccoli",
+  "source": "USDA Agricultural Marketing Service - Broccoli Inspection Instructions (November 2008)",
+  "us_standard_section": "51.3555",
+  "defect_types": {
+    "serious": [
+      {
+        "name": "Pin Rot",
+        "code": "pin_rot",
+        "severity": "serious",
+        "description": "Rotting at the base of florets, typically appearing as dark, soft, or mushy areas",
+        "inspection_notes": "Check base of florets for signs of decay or rot"
+      },
+      {
+        "name": "Decay",
+        "code": "decay",
+        "severity": "serious",
+        "description": "Decomposition or spoilage, including bacterial or fungal growth",
+        "inspection_notes": "Any visible decay is considered serious"
+      },
+      {
+        "name": "Freezing Injury",
+        "code": "freezing_injury",
+        "severity": "serious",
+        "description": "Damage from exposure to freezing temperatures, causing water-soaked appearance or blackening",
+        "inspection_notes": "Check for water-soaked areas or blackened tissue"
+      },
+      {
+        "name": "Hollow Stem",
+        "code": "hollow_stem",
+        "severity": "serious",
+        "description": "Hollow or empty stem cavity, especially if dark discoloration affects area greater than 1 inch in aggregate",
+        "inspection_notes": "Cut stems to check for hollow areas with dark discoloration"
+      },
+      {
+        "name": "Early Oxidation",
+        "code": "early_oxidation",
+        "severity": "serious",
+        "description": "Premature browning or discoloration indicating quality deterioration",
+        "inspection_notes": "Look for brown or darkened areas on florets"
+      },
+      {
+        "name": "Black Heart",
+        "code": "black_heart",
+        "severity": "serious",
+        "description": "Internal blackening of the stem, typically visible when cut",
+        "inspection_notes": "Cut stems to inspect internal condition"
+      }
+    ],
+    "minor": [
+      {
+        "name": "Mechanical Damage",
+        "code": "mechanical_damage",
+        "severity": "minor",
+        "description": "Physical damage from handling, shipping, or processing",
+        "inspection_notes": "Check for cuts, bruises, or broken florets"
+      },
+      {
+        "name": "Discoloration",
+        "code": "discoloration",
+        "severity": "minor",
+        "description": "Color variations, blemishes, or spots that do not indicate decay",
+        "inspection_notes": "Distinguish from serious defects like decay or oxidation"
+      },
+      {
+        "name": "Scarring",
+        "code": "scarring",
+        "severity": "minor",
+        "description": "Surface scars or marks from growth or handling",
+        "inspection_notes": "Surface marks that don't affect internal quality"
+      },
+      {
+        "name": "Yellowing",
+        "code": "yellowing",
+        "severity": "minor",
+        "description": "Yellow discoloration indicating age or over-maturity",
+        "inspection_notes": "Yellow florets indicate reduced quality but not decay"
+      },
+      {
+        "name": "Cat Eye",
+        "code": "cat_eye",
+        "severity": "minor",
+        "description": "Small circular blemishes or spots on florets",
+        "inspection_notes": "Cosmetic defect, typically minor"
+      },
+      {
+        "name": "Off Size",
+        "code": "offsize",
+        "severity": "minor",
+        "description": "Size variations outside specified grade requirements",
+        "inspection_notes": "Measure length and diameter against grade specifications"
+      },
+      {
+        "name": "Deformed",
+        "code": "deformed",
+        "severity": "minor",
+        "description": "Misshapen or irregular form that doesn't meet grade specifications",
+        "inspection_notes": "Check for abnormal shape or structure"
+      }
+    ]
+  },
+  "grade_standards": {
+    "us_no_1": {
+      "name": "U.S. No. 1",
+      "total_defects_percent": 10.0,
+      "serious_defects_percent": 2.0,
+      "decay_percent": 0.0,
+      "description": "Broccoli that meets the requirements for U.S. No. 1 grade"
+    },
+    "us_no_2": {
+      "name": "U.S. No. 2",
+      "total_defects_percent": 20.0,
+      "serious_defects_percent": 4.0,
+      "decay_percent": 0.0,
+      "description": "Broccoli that meets the requirements for U.S. No. 2 grade"
+    }
+  },
+  "tolerances": {
+    "us_no_1": {
+      "total_defects_percent": 10.0,
+      "serious_defects_percent": 2.0,
+      "decay_percent": 0.0,
+      "other_serious_defects_percent": 2.0,
+      "minor_defects_percent": 8.0
+    },
+    "us_no_2": {
+      "total_defects_percent": 20.0,
+      "serious_defects_percent": 4.0,
+      "decay_percent": 0.0,
+      "other_serious_defects_percent": 4.0,
+      "minor_defects_percent": 16.0
+    }
+  },
+  "inspection_procedures": {
+    "sampling": {
+      "method": "Representative sampling",
+      "notes": "Sample should be representative of the entire lot"
+    },
+    "examination": {
+      "visual": "Examine florets, stems, and overall appearance",
+      "cutting": "Cut stems to check for hollow stem, black heart, or internal defects",
+      "temperature": "Check receiving temperature (should be ≤38°F)"
+    },
+    "defect_calculation": {
+      "method": "Percentage based on count or weight",
+      "notes": "When florets are not fairly uniform in size, percentages shall be determined on the basis of weight"
+    }
+  },
+  "defect_descriptions": {},
+  "temperature": {
+    "optimum_transit_temp_f": 32.0,
+    "recommended_range": "32-36",
+    "chilling_injury": false,
+    "notes": "Broccoli should be stored and transported at 32°F to maintain quality"
+  },
+  "paca_delivery_guidelines": {
+    "day_1": {
+      "total_defects_allowed_percent": 10.0,
+      "serious_defects_allowed_percent": 10.0,
+      "decay_allowed_percent": 2.0,
+      "other_serious_defects_percent": 8.0,
+      "minor_defects_allowed_percent": 0.0
+    },
+    "day_2": {
+      "total_defects_allowed_percent": 11.0,
+      "serious_defects_allowed_percent": 11.0,
+      "decay_allowed_percent": 2.0,
+      "other_serious_defects_percent": 9.0,
+      "minor_defects_allowed_percent": 0.0
+    },
+    "day_3": {
+      "total_defects_allowed_percent": 13.0,
+      "serious_defects_allowed_percent": 13.0,
+      "decay_allowed_percent": 3.0,
+      "other_serious_defects_percent": 10.0,
+      "minor_defects_allowed_percent": 0.0
+    },
+    "day_4": {
+      "total_defects_allowed_percent": 14.0,
+      "serious_defects_allowed_percent": 14.0,
+      "decay_allowed_percent": 4.0,
+      "other_serious_defects_percent": 10.0,
+      "minor_defects_allowed_percent": 0.0
+    },
+    "day_5": {
+      "total_defects_allowed_percent": 15.0,
+      "serious_defects_allowed_percent": 15.0,
+      "decay_allowed_percent": 4.0,
+      "other_serious_defects_percent": 11.0,
+      "minor_defects_allowed_percent": 0.0
+    }
+  }
+}

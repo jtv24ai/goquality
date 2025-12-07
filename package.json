@@ -1,0 +1,23 @@
+{
+  "name": "goquality",
+  "version": "1.0.0",
+  "description": "Quality Control Inspection App",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "web",
+    "mobile",
+    "shared"
+  ],
+  "scripts": {
+    "dev:backend": "cd backend && npm run dev",
+    "dev:web": "cd web && npm run dev",
+    "dev": "npm run dev:backend & npm run dev:web",
+    "build": "npm run build --workspaces",
+    "install:all": "npm install && npm install --workspaces"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
+

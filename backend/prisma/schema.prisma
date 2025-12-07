@@ -1,0 +1,310 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum UserRole {
+  ORG_ADMIN
+  UNIT_ADMIN
+  INSPECTOR
+  VIEWER
+}
+
+enum ControlPoint {
+  Field
+  Receiving
+  PackLine
+  ColdStorage
+  Shipping
+}
+
+enum SpecType {
+  Text
+  Integer
+  Decimal
+  Boolean
+  Date
+  Temperature
+  Weight
+  Percent
+  List
+  Score
+}
+
+enum UnitRole {
+  ORG_ADMIN
+  UNIT_ADMIN
+  INSPECTOR
+  VIEWER
+}
+
+model User {
+  id        String   @id @default(uuid())
+  email     String   @unique
+  password  String? // Hashed password (optional, for migration period)
+  clerkId   String?  @unique // Clerk user ID
+  name      String
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  units                UserUnit[]
+  inspectorInspections InspectorInspection[]
+}
+
+model Unit {
+  id          String   @id @default(uuid())
+  name        String
+  description String?
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  users                   UserUnit[]
+  inspectionPlans         InspectionPlan[]
+  inspections             Inspection[]
+  lookups                 Lookup[]
+  specs                   Spec[]
+  defectGroups            DefectGroup[]
+  defectTypes             DefectType[]
+  barcodeMappings         BarcodeMapping[]
+  commoditySpecifications CommoditySpecification[]
+}
+
+model UserUnit {
+  id     String   @id @default(uuid())
+  userId String
+  unitId String
+  role   UnitRole
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  unit Unit @relation(fields: [unitId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, unitId])
+  @@index([userId])
+  @@index([unitId])
+}
+
+model Spec {
+  id          String   @id @default(uuid())
+  name        String
+  type        SpecType
+  description String?
+  listValues  String[] // For List type specs
+  unitId      String?
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  unit       Unit?                 @relation(fields: [unitId], references: [id], onDelete: Cascade)
+  planFields InspectionPlanField[]
+
+  @@index([unitId])
+}
+
+model InspectionPlan {
+  id                 String        @id @default(uuid())
+  name               String
+  commodity          String?
+  controlPoint       ControlPoint?
+  apiKey             String        @unique @default(uuid())
+  unitId             String
+  usGradeStandard    String? // Auto-applied from PACA
+  optimumTransitTemp Float? // Auto-applied from PACA
+  pieceSamples       Int? // Number of piece samples to inspect
+  cartonSamples      Int? // Number of carton (box/bag) samples to inspect (default: 5)
+  createdAt          DateTime      @default(now())
+  updatedAt          DateTime      @updatedAt
+
+  unit        Unit                  @relation(fields: [unitId], references: [id], onDelete: Cascade)
+  fields      InspectionPlanField[]
+  inspections Inspection[]
+
+  @@index([unitId])
+}
+
+model InspectionPlanField {
+  id         String  @id @default(uuid())
+  planId     String
+  specId     String
+  order      Int
+  required   Boolean @default(false)
+  lookupType String? // If field references a lookup table
+
+  plan   InspectionPlan    @relation(fields: [planId], references: [id], onDelete: Cascade)
+  spec   Spec              @relation(fields: [specId], references: [id])
+  values InspectionValue[]
+
+  @@index([planId])
+  @@index([specId])
+}
+
+model Inspection {
+  id          String   @id @default(uuid())
+  planId      String
+  unitId      String
+  deliveryDay Int? // Delivery day (1-5) for PACA calculation
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  plan       InspectionPlan        @relation(fields: [planId], references: [id])
+  unit       Unit                  @relation(fields: [unitId], references: [id], onDelete: Cascade)
+  inspectors InspectorInspection[]
+  values     InspectionValue[]
+  photos     Photo[]
+
+  @@index([unitId])
+}
+
+model InspectorInspection {
+  id           String @id @default(uuid())
+  inspectionId String
+  inspectorId  String
+
+  inspection Inspection @relation(fields: [inspectionId], references: [id], onDelete: Cascade)
+  inspector  User       @relation(fields: [inspectorId], references: [id])
+
+  @@unique([inspectionId, inspectorId])
+  @@index([inspectionId])
+  @@index([inspectorId])
+}
+
+model InspectionValue {
+  id           String   @id @default(uuid())
+  inspectionId String
+  fieldId      String
+  value        String? // Store as JSON string for flexibility
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  inspection Inspection          @relation(fields: [inspectionId], references: [id], onDelete: Cascade)
+  field      InspectionPlanField @relation(fields: [fieldId], references: [id])
+
+  @@unique([inspectionId, fieldId])
+  @@index([inspectionId])
+  @@index([fieldId])
+}
+
+model Photo {
+  id           String   @id @default(uuid())
+  inspectionId String
+  url          String
+  thumbnailUrl String?
+  createdAt    DateTime @default(now())
+
+  inspection Inspection @relation(fields: [inspectionId], references: [id], onDelete: Cascade)
+
+  @@index([inspectionId])
+}
+
+model Lookup {
+  id        String   @id @default(uuid())
+  type      String // 'Customer', 'Grower', 'Facility', 'Variety', etc.
+  name      String
+  code      String?
+  metadata  Json? // Additional flexible data
+  unitId    String
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  unit Unit @relation(fields: [unitId], references: [id], onDelete: Cascade)
+
+  @@index([unitId])
+  @@index([type])
+  @@index([type, name])
+}
+
+model DefectType {
+  id          String   @id @default(uuid())
+  name        String
+  groupId     String?
+  description String?
+  commodity   String? // Link to specific commodity (Broccoli, Carrots, etc.)
+  metadata    Json? // USDA defect information: severity, limits, sources, etc.
+  unitId      String
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  group DefectGroup? @relation(fields: [groupId], references: [id])
+  unit  Unit         @relation(fields: [unitId], references: [id], onDelete: Cascade)
+
+  @@index([unitId])
+  @@index([commodity])
+  @@index([commodity, unitId])
+}
+
+model DefectGroup {
+  id          String   @id @default(uuid())
+  name        String
+  description String?
+  unitId      String
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  unit        Unit         @relation(fields: [unitId], references: [id], onDelete: Cascade)
+  defectTypes DefectType[]
+
+  @@index([unitId])
+}
+
+model BarcodeMapping {
+  id        String   @id @default(uuid())
+  barcode   String
+  data      Json // Mapped inspection data
+  unitId    String
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  unit Unit @relation(fields: [unitId], references: [id], onDelete: Cascade)
+
+  @@unique([barcode, unitId])
+  @@index([unitId])
+}
+
+model TranslationCache {
+  id             String   @id @default(uuid())
+  sourceText     String
+  sourceLang     String
+  targetLang     String
+  translatedText String
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+
+  @@unique([sourceText, sourceLang, targetLang])
+  @@index([sourceLang, targetLang])
+}
+
+model CommoditySpecification {
+  id                 String       @id @default(uuid())
+  commodity          String
+  controlPoint       ControlPoint
+  unitId             String
+  usGradeStandard    String?
+  optimumTransitTemp Float?
+  description        String?
+
+  // USDA PACA Guidelines (stored as JSON for flexibility)
+  pacaGuidelines Json?
+
+  // Defect configuration
+  defectIds String[] // Array of DefectType IDs
+
+  // Additional metadata
+  metadata Json?
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  createdBy String? // User ID who created this spec
+
+  unit Unit @relation(fields: [unitId], references: [id], onDelete: Cascade)
+
+  @@unique([commodity, controlPoint, unitId])
+  @@index([unitId])
+  @@index([commodity])
+  @@index([controlPoint])
+  @@index([commodity, controlPoint])
+}

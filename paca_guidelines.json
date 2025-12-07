@@ -1,0 +1,568 @@
+{
+  "version": "1.0.0",
+  "last_updated": "2025-12-03T16:20:18.307248",
+  "source_url": "https://www.ams.usda.gov/sites/default/files/media/PACA-GoodDeliveryGuidelines.pdf",
+  "commodities": [
+    {
+      "name": "Broccoli",
+      "us_grade_standard": "10-2",
+      "optimum_transit_temp_f": 32.0,
+      "optimum_transit_temp_range": null,
+      "chilling_injury": false,
+      "additional_tolerances": false,
+      "destination_standard": false,
+      "delivery_guidelines": [
+        {
+          "day": 1,
+          "total_defects_allowed_percent": 10.0,
+          "serious_defects_allowed_percent": 10.0,
+          "decay_allowed_percent": 2.0,
+          "other_serious_defects_percent": 8.0,
+          "minor_defects_allowed_percent": 0.0
+        },
+        {
+          "day": 2,
+          "total_defects_allowed_percent": 11.0,
+          "serious_defects_allowed_percent": 11.0,
+          "decay_allowed_percent": 2.0,
+          "other_serious_defects_percent": 9.0,
+          "minor_defects_allowed_percent": 0.0
+        },
+        {
+          "day": 3,
+          "total_defects_allowed_percent": 13.0,
+          "serious_defects_allowed_percent": 13.0,
+          "decay_allowed_percent": 3.0,
+          "other_serious_defects_percent": 10.0,
+          "minor_defects_allowed_percent": 0.0
+        },
+        {
+          "day": 4,
+          "total_defects_allowed_percent": 14.0,
+          "serious_defects_allowed_percent": 14.0,
+          "decay_allowed_percent": 4.0,
+          "other_serious_defects_percent": 10.0,
+          "minor_defects_allowed_percent": 0.0
+        },
+        {
+          "day": 5,
+          "total_defects_allowed_percent": 15.0,
+          "serious_defects_allowed_percent": 15.0,
+          "decay_allowed_percent": 4.0,
+          "other_serious_defects_percent": 11.0,
+          "minor_defects_allowed_percent": 0.0
+        }
+      ]
+    },
+    {
+      "name": "Celery",
+      "us_grade_standard": "10-2",
+      "optimum_transit_temp_f": 32.0,
+      "optimum_transit_temp_range": null,
+      "chilling_injury": false,
+      "additional_tolerances": false,
+      "destination_standard": false,
+      "delivery_guidelines": [
+        {
+          "day": 1,
+          "total_defects_allowed_percent": 10.0,
+          "serious_defects_allowed_percent": 10.0,
+          "decay_allowed_percent": 2.0,
+          "other_serious_defects_percent": 8.0,
+          "minor_defects_allowed_percent": 0.0
+        },
+        {
+          "day": 2,
+          "total_defects_allowed_percent": 11.0,
+          "serious_defects_allowed_percent": 11.0,
+          "decay_allowed_percent": 2.0,
+          "other_serious_defects_percent": 9.0,
+          "minor_defects_allowed_percent": 0.0
+        },
+        {
+          "day": 3,
+          "total_defects_allowed_percent": 13.0,
+          "serious_defects_allowed_percent": 13.0,
+          "decay_allowed_percent": 3.0,
+          "other_serious_defects_percent": 10.0,
+          "minor_defects_allowed_percent": 0.0
+        },
+        {
+          "day": 4,
+          "total_defects_allowed_percent": 14.0,
+          "serious_defects_allowed_percent": 14.0,
+          "decay_allowed_percent": 4.0,
+          "other_serious_defects_percent": 10.0,
+          "minor_defects_allowed_percent": 0.0
+        },
+        {
+          "day": 5,
+          "total_defects_allowed_percent": 15.0,
+          "serious_defects_allowed_percent": 15.0,
+          "decay_allowed_percent": 4.0,
+          "other_serious_defects_percent": 11.0,
+          "minor_defects_allowed_percent": 0.0
+        }
+      ]
+    },
+    {
+      "name": "Carrots, Topped",
+      "us_grade_standard": "10-5-2",
+      "optimum_transit_temp_f": 32.0,
+      "optimum_transit_temp_range": null,
+      "chilling_injury": false,
+      "additional_tolerances": false,
+      "destination_standard": false,
+      "delivery_guidelines": [
+        {
+          "day": 1,
+          "total_defects_allowed_percent": 17.0,
+          "serious_defects_allowed_percent": 5.0,
+          "decay_allowed_percent": 2.0,
+          "other_serious_defects_percent": 3.0,
+          "minor_defects_allowed_percent": 10.0
+        },
+        {
+          "day": 2,
+          "total_defects_allowed_percent": 20.0,
+          "serious_defects_allowed_percent": 6.0,
+          "decay_allowed_percent": 2.0,
+          "other_serious_defects_percent": 4.0,
+          "minor_defects_allowed_percent": 12.0
+        },
+        {
+          "day": 3,
+          "total_defects_allowed_percent": 23.0,
+          "serious_defects_allowed_percent": 7.0,
+          "decay_allowed_percent": 3.0,
+          "other_serious_defects_percent": 4.0,
+          "minor_defects_allowed_percent": 13.0
+        },
+        {
+          "day": 4,
+          "total_defects_allowed_percent": 26.0,
+          "serious_defects_allowed_percent": 8.0,
+          "decay_allowed_percent": 4.0,
+          "other_serious_defects_percent": 4.0,
+          "minor_defects_allowed_percent": 14.0
+        },
+        {
+          "day": 5,
+          "total_defects_allowed_percent": 27.0,
+          "serious_defects_allowed_percent": 8.0,
+          "decay_allowed_percent": 4.0,
+          "other_serious_defects_percent": 4.0,
+          "minor_defects_allowed_percent": 15.0
+        }
+      ]
+    },
+    {
+      "name": "Carrots, Bunched",
+      "us_grade_standard": "10-5-1",
+      "optimum_transit_temp_f": 32.0,
+      "optimum_transit_temp_range": null,
+      "chilling_injury": false,
+      "additional_tolerances": false,
+      "destination_standard": false,
+      "delivery_guidelines": [
+        {
+          "day": 1,
+          "total_defects_allowed_percent": 16.0,
+          "serious_defects_allowed_percent": 5.0,
+          "decay_allowed_percent": 1.0,
+          "other_serious_defects_percent": 4.0,
+          "minor_defects_allowed_percent": 10.0
+        },
+        {
+          "day": 2,
+          "total_defects_allowed_percent": 18.0,
+          "serious_defects_allowed_percent": 6.0,
+          "decay_allowed_percent": 1.0,
+          "other_serious_defects_percent": 5.0,
+          "minor_defects_allowed_percent": 11.0
+        },
+        {
+          "day": 3,
+          "total_defects_allowed_percent": 22.0,
+          "serious_defects_allowed_percent": 7.0,
+          "decay_allowed_percent": 2.0,
+          "other_serious_defects_percent": 5.0,
+          "minor_defects_allowed_percent": 13.0
+        },
+        {
+          "day": 4,
+          "total_defects_allowed_percent": 25.0,
+          "serious_defects_allowed_percent": 8.0,
+          "decay_allowed_percent": 3.0,
+          "other_serious_defects_percent": 5.0,
+          "minor_defects_allowed_percent": 14.0
+        },
+        {
+          "day": 5,
+          "total_defects_allowed_percent": 26.0,
+          "serious_defects_allowed_percent": 8.0,
+          "decay_allowed_percent": 3.0,
+          "other_serious_defects_percent": 5.0,
+          "minor_defects_allowed_percent": 15.0
+        }
+      ]
+    },
+    {
+      "name": "Lettuce, Head (Iceberg)",
+      "us_grade_standard": null,
+      "optimum_transit_temp_f": 32.0,
+      "optimum_transit_temp_range": null,
+      "chilling_injury": false,
+      "additional_tolerances": false,
+      "destination_standard": false,
+      "delivery_guidelines": [
+        {
+          "day": 1,
+          "total_defects_allowed_percent": 21.0,
+          "serious_defects_allowed_percent": 6.0,
+          "decay_allowed_percent": 3.0,
+          "other_serious_defects_percent": 3.0,
+          "minor_defects_allowed_percent": 12.0
+        },
+        {
+          "day": 2,
+          "total_defects_allowed_percent": 23.0,
+          "serious_defects_allowed_percent": 7.0,
+          "decay_allowed_percent": 3.0,
+          "other_serious_defects_percent": 4.0,
+          "minor_defects_allowed_percent": 13.0
+        },
+        {
+          "day": 3,
+          "total_defects_allowed_percent": 25.0,
+          "serious_defects_allowed_percent": 7.0,
+          "decay_allowed_percent": 4.0,
+          "other_serious_defects_percent": 3.0,
+          "minor_defects_allowed_percent": 14.0
+        },
+        {
+          "day": 4,
+          "total_defects_allowed_percent": 27.0,
+          "serious_defects_allowed_percent": 8.0,
+          "decay_allowed_percent": 4.0,
+          "other_serious_defects_percent": 4.0,
+          "minor_defects_allowed_percent": 15.0
+        },
+        {
+          "day": 5,
+          "total_defects_allowed_percent": 29.0,
+          "serious_defects_allowed_percent": 9.0,
+          "decay_allowed_percent": 5.0,
+          "other_serious_defects_percent": 4.0,
+          "minor_defects_allowed_percent": 15.0
+        }
+      ]
+    },
+    {
+      "name": "Lettuce, Leaf",
+      "us_grade_standard": "12-6-3",
+      "optimum_transit_temp_f": 32.0,
+      "optimum_transit_temp_range": null,
+      "chilling_injury": false,
+      "additional_tolerances": false,
+      "destination_standard": false,
+      "delivery_guidelines": [
+        {
+          "day": 1,
+          "total_defects_allowed_percent": 21.0,
+          "serious_defects_allowed_percent": 6.0,
+          "decay_allowed_percent": 3.0,
+          "other_serious_defects_percent": 3.0,
+          "minor_defects_allowed_percent": 12.0
+        },
+        {
+          "day": 2,
+          "total_defects_allowed_percent": 23.0,
+          "serious_defects_allowed_percent": 7.0,
+          "decay_allowed_percent": 3.0,
+          "other_serious_defects_percent": 4.0,
+          "minor_defects_allowed_percent": 13.0
+        },
+        {
+          "day": 3,
+          "total_defects_allowed_percent": 25.0,
+          "serious_defects_allowed_percent": 7.0,
+          "decay_allowed_percent": 4.0,
+          "other_serious_defects_percent": 3.0,
+          "minor_defects_allowed_percent": 14.0
+        },
+        {
+          "day": 4,
+          "total_defects_allowed_percent": 27.0,
+          "serious_defects_allowed_percent": 8.0,
+          "decay_allowed_percent": 4.0,
+          "other_serious_defects_percent": 4.0,
+          "minor_defects_allowed_percent": 15.0
+        },
+        {
+          "day": 5,
+          "total_defects_allowed_percent": 29.0,
+          "serious_defects_allowed_percent": 9.0,
+          "decay_allowed_percent": 5.0,
+          "other_serious_defects_percent": 4.0,
+          "minor_defects_allowed_percent": 15.0
+        }
+      ]
+    },
+    {
+      "name": "Apples",
+      "us_grade_standard": "10-5-1",
+      "optimum_transit_temp_f": 31.0,
+      "optimum_transit_temp_range": "30-32",
+      "chilling_injury": false,
+      "additional_tolerances": false,
+      "destination_standard": false,
+      "delivery_guidelines": [
+        {
+          "day": 1,
+          "total_defects_allowed_percent": 16.0,
+          "serious_defects_allowed_percent": 5.0,
+          "decay_allowed_percent": 1.0,
+          "other_serious_defects_percent": 4.0,
+          "minor_defects_allowed_percent": 10.0
+        },
+        {
+          "day": 2,
+          "total_defects_allowed_percent": 18.0,
+          "serious_defects_allowed_percent": 6.0,
+          "decay_allowed_percent": 1.0,
+          "other_serious_defects_percent": 5.0,
+          "minor_defects_allowed_percent": 11.0
+        },
+        {
+          "day": 3,
+          "total_defects_allowed_percent": 22.0,
+          "serious_defects_allowed_percent": 7.0,
+          "decay_allowed_percent": 2.0,
+          "other_serious_defects_percent": 5.0,
+          "minor_defects_allowed_percent": 13.0
+        },
+        {
+          "day": 4,
+          "total_defects_allowed_percent": 25.0,
+          "serious_defects_allowed_percent": 8.0,
+          "decay_allowed_percent": 3.0,
+          "other_serious_defects_percent": 5.0,
+          "minor_defects_allowed_percent": 14.0
+        },
+        {
+          "day": 5,
+          "total_defects_allowed_percent": 26.0,
+          "serious_defects_allowed_percent": 8.0,
+          "decay_allowed_percent": 3.0,
+          "other_serious_defects_percent": 5.0,
+          "minor_defects_allowed_percent": 15.0
+        }
+      ]
+    },
+    {
+      "name": "Carrots, Trimmed Tops",
+      "us_grade_standard": "10-5-1",
+      "optimum_transit_temp_f": 32.0,
+      "optimum_transit_temp_range": null,
+      "chilling_injury": false,
+      "additional_tolerances": false,
+      "destination_standard": false,
+      "delivery_guidelines": [
+        {
+          "day": 1,
+          "total_defects_allowed_percent": 16.0,
+          "serious_defects_allowed_percent": 5.0,
+          "decay_allowed_percent": 1.0,
+          "other_serious_defects_percent": 4.0,
+          "minor_defects_allowed_percent": 10.0
+        },
+        {
+          "day": 2,
+          "total_defects_allowed_percent": 18.0,
+          "serious_defects_allowed_percent": 6.0,
+          "decay_allowed_percent": 1.0,
+          "other_serious_defects_percent": 5.0,
+          "minor_defects_allowed_percent": 11.0
+        },
+        {
+          "day": 3,
+          "total_defects_allowed_percent": 22.0,
+          "serious_defects_allowed_percent": 7.0,
+          "decay_allowed_percent": 2.0,
+          "other_serious_defects_percent": 5.0,
+          "minor_defects_allowed_percent": 13.0
+        },
+        {
+          "day": 4,
+          "total_defects_allowed_percent": 25.0,
+          "serious_defects_allowed_percent": 8.0,
+          "decay_allowed_percent": 3.0,
+          "other_serious_defects_percent": 5.0,
+          "minor_defects_allowed_percent": 14.0
+        },
+        {
+          "day": 5,
+          "total_defects_allowed_percent": 26.0,
+          "serious_defects_allowed_percent": 8.0,
+          "decay_allowed_percent": 3.0,
+          "other_serious_defects_percent": 5.0,
+          "minor_defects_allowed_percent": 15.0
+        }
+      ]
+    },
+    {
+      "name": "Cauliflower",
+      "us_grade_standard": "10-5-1",
+      "optimum_transit_temp_f": 32.0,
+      "optimum_transit_temp_range": null,
+      "chilling_injury": false,
+      "additional_tolerances": false,
+      "destination_standard": false,
+      "delivery_guidelines": [
+        {
+          "day": 1,
+          "total_defects_allowed_percent": 16.0,
+          "serious_defects_allowed_percent": 5.0,
+          "decay_allowed_percent": 1.0,
+          "other_serious_defects_percent": 4.0,
+          "minor_defects_allowed_percent": 10.0
+        },
+        {
+          "day": 2,
+          "total_defects_allowed_percent": 18.0,
+          "serious_defects_allowed_percent": 6.0,
+          "decay_allowed_percent": 1.0,
+          "other_serious_defects_percent": 5.0,
+          "minor_defects_allowed_percent": 11.0
+        },
+        {
+          "day": 3,
+          "total_defects_allowed_percent": 22.0,
+          "serious_defects_allowed_percent": 7.0,
+          "decay_allowed_percent": 2.0,
+          "other_serious_defects_percent": 5.0,
+          "minor_defects_allowed_percent": 13.0
+        },
+        {
+          "day": 4,
+          "total_defects_allowed_percent": 25.0,
+          "serious_defects_allowed_percent": 8.0,
+          "decay_allowed_percent": 3.0,
+          "other_serious_defects_percent": 5.0,
+          "minor_defects_allowed_percent": 14.0
+        },
+        {
+          "day": 5,
+          "total_defects_allowed_percent": 26.0,
+          "serious_defects_allowed_percent": 8.0,
+          "decay_allowed_percent": 3.0,
+          "other_serious_defects_percent": 5.0,
+          "minor_defects_allowed_percent": 15.0
+        }
+      ]
+    },
+    {
+      "name": "Cabbage",
+      "us_grade_standard": "10-2",
+      "optimum_transit_temp_f": 32.0,
+      "optimum_transit_temp_range": null,
+      "chilling_injury": false,
+      "additional_tolerances": false,
+      "destination_standard": false,
+      "delivery_guidelines": [
+        {
+          "day": 1,
+          "total_defects_allowed_percent": 10.0,
+          "serious_defects_allowed_percent": 10.0,
+          "decay_allowed_percent": 2.0,
+          "other_serious_defects_percent": 8.0,
+          "minor_defects_allowed_percent": 0.0
+        },
+        {
+          "day": 2,
+          "total_defects_allowed_percent": 11.0,
+          "serious_defects_allowed_percent": 11.0,
+          "decay_allowed_percent": 2.0,
+          "other_serious_defects_percent": 9.0,
+          "minor_defects_allowed_percent": 0.0
+        },
+        {
+          "day": 3,
+          "total_defects_allowed_percent": 13.0,
+          "serious_defects_allowed_percent": 13.0,
+          "decay_allowed_percent": 3.0,
+          "other_serious_defects_percent": 10.0,
+          "minor_defects_allowed_percent": 0.0
+        },
+        {
+          "day": 4,
+          "total_defects_allowed_percent": 14.0,
+          "serious_defects_allowed_percent": 14.0,
+          "decay_allowed_percent": 4.0,
+          "other_serious_defects_percent": 10.0,
+          "minor_defects_allowed_percent": 0.0
+        },
+        {
+          "day": 5,
+          "total_defects_allowed_percent": 15.0,
+          "serious_defects_allowed_percent": 15.0,
+          "decay_allowed_percent": 4.0,
+          "other_serious_defects_percent": 11.0,
+          "minor_defects_allowed_percent": 0.0
+        }
+      ]
+    },
+    {
+      "name": "Brussels Sprouts",
+      "us_grade_standard": "10-2",
+      "optimum_transit_temp_f": 32.0,
+      "optimum_transit_temp_range": null,
+      "chilling_injury": false,
+      "additional_tolerances": false,
+      "destination_standard": false,
+      "delivery_guidelines": [
+        {
+          "day": 1,
+          "total_defects_allowed_percent": 10.0,
+          "serious_defects_allowed_percent": 10.0,
+          "decay_allowed_percent": 2.0,
+          "other_serious_defects_percent": 8.0,
+          "minor_defects_allowed_percent": 0.0
+        },
+        {
+          "day": 2,
+          "total_defects_allowed_percent": 11.0,
+          "serious_defects_allowed_percent": 11.0,
+          "decay_allowed_percent": 2.0,
+          "other_serious_defects_percent": 9.0,
+          "minor_defects_allowed_percent": 0.0
+        },
+        {
+          "day": 3,
+          "total_defects_allowed_percent": 13.0,
+          "serious_defects_allowed_percent": 13.0,
+          "decay_allowed_percent": 3.0,
+          "other_serious_defects_percent": 10.0,
+          "minor_defects_allowed_percent": 0.0
+        },
+        {
+          "day": 4,
+          "total_defects_allowed_percent": 14.0,
+          "serious_defects_allowed_percent": 14.0,
+          "decay_allowed_percent": 4.0,
+          "other_serious_defects_percent": 10.0,
+          "minor_defects_allowed_percent": 0.0
+        },
+        {
+          "day": 5,
+          "total_defects_allowed_percent": 15.0,
+          "serious_defects_allowed_percent": 15.0,
+          "decay_allowed_percent": 4.0,
+          "other_serious_defects_percent": 11.0,
+          "minor_defects_allowed_percent": 0.0
+        }
+      ]
+    }
+  ]
+}
